@@ -1,6 +1,6 @@
-# Lumiverse 채팅 목록 (Spindle)
+# Lumiverse 채팅 목록 (확장/Spindle)
 
-루미버스에서 여러 채팅방을 오갈 때 편하게 쓰려고 만든 비공식 스핀들입니다.
+루미버스에서 여러 채팅방을 오갈 때 편하게 쓰려고 만든 비공식 확장 프로그램입니다.
 
 ## 기능
 - 캐릭터와 채팅방 이름으로 검색, 최근 대화순 정렬
@@ -23,3 +23,34 @@
 - 기존 로컬 설치와 식별자(rp_chat_list)가 같습니다. 기존 설치가 있다면 중복 설치하지 마세요.
 
 제작: Candid · v1.1.4
+
+---
+
+# Lumiverse Chat List
+
+An unofficial Lumiverse extension (Spindle) for switching between and organizing chat sessions more easily.
+
+## Features
+
+- Search by character or chat name and sort by most recent activity.
+- See character avatars and last-message previews; highlight the active chat.
+- On desktop, right-click a chat to pin it (up to five), rename it, or delete it.
+- Select and delete multiple chats together after confirmation.
+- Browse 60 chats at a time, with load-more and refresh controls.
+- Excludes chats hidden from the home screen.
+
+## Installation
+
+1. Open the Extensions (Spindles) settings in Lumiverse.
+2. Install from the GitHub URL: `https://github.com/candid0649/lumiverse-chat-list` (available to other users once the repository is public).
+3. Enable the extension and grant the requested `chats` permission.
+4. Open the Chat List tab in the side drawer.
+
+## Notes
+
+- **Deletion is permanent:** it removes the actual chat and its messages. Double-check your selection and back up important chats first. The confirmation dialog can be canceled, but a completed deletion cannot be undone through this extension.
+- No model calls, API keys, backend module, or external libraries are required. Only pinned chat IDs are stored in extension settings; chat data is accessed through Lumiverse's own API.
+- Built for my personal setup. Compatibility with every Lumiverse version, theme, and mobile environment is not guaranteed. Desktop right-click actions may be difficult to access on mobile.
+- If you already have an installation with the extension ID `rp_chat_list`, do not install a duplicate.
+
+Created by Candid · v1.1.4
