@@ -1,0 +1,13 @@
+{
+  "identifier": "rp_chat_list",
+  "name": "RP · 채팅 목록",
+  "version": "1.1.4",
+  "author": "Candid",
+  "description": "최근 대화 검색, 고정(최대 5개), 이름 변경, 선택 삭제. 홈에서 숨긴 방은 제외합니다.",
+  "github": "https://github.com/candid0649/lumiverse-chat-list",
+  "homepage": "https://github.com/candid0649/lumiverse-chat-list",
+  "permissions": [
+    "chats"
+  ],
+  "entry_frontend": "frontend.js"
+}
